@@ -1,4 +1,4 @@
-# InternGrow - Multi-Functional OS Automation Suite
+# Multi-Functional OS Automation Suite
 
 ## Overview
 This repository contains the solution for **Task 3** of the Python Programming Track at InternGrow. It features a unified automation script designed to handle essential OS-level utility operations efficiently[cite: 1].
